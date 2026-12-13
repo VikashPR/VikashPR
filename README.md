@@ -45,7 +45,7 @@ const VikashPR = {
            js: ["Vue.js", "React.js", "Next.js", "Springboot"]
        },
        backEnd: {
-           basS: ["Firebase"]
+           basS: ["Firebase", "Springboot"]
        },
        competitive: {
            compilerLang: ["C/C++"],
